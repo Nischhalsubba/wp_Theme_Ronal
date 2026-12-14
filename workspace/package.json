@@ -26,7 +26,7 @@
     "@babel/core": "^7.0.0",
     "@babel/preset-env": "^7.0.0",
     "autoprefixer": "^10.4.19",
-    "cssnano": "^6.1.2",
+    "cssnano": "^10.1.1",
     "gulp": "5.0.1",
     "gulp-babel": "^8.0.0",
     "gulp-concat": "^2.6.1",
